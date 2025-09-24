@@ -1,42 +1,27 @@
 <!DOCTYPE html>
-<!--全局html基础结构-->
 <html lang="zh-CN" class="mingInit">
 
-<!---------------------->
-
 <head>
-    <!--指定编码-->
     <meta charset="utf-8">
-
-    <!--设置viewport信息-->
-    <!--视图宽度=设备视图宽度-->
-    <!--默认缩放=不缩放(1)-->
-    <meta name="viewport" content="width=1024px height=768px">
-
-    <!--指定作者-->
-    <meta name="author" content="MingMoe">
-
+    <meta name="viewport" content="width=1024,height=762">
+    <link rel="preload" href="background.jpg" as="image" />
+    <link rel="preload" href="earth.jpg" as="image" />
+    <meta name="author" content="kawayi.moe">
     <link rel="icon" type="image/x-icon" href="earth.jpg">
-
-    <!--设置Title-->
     <title>🌏戈多的网络导航🌏</title>
-
     <style>
       .mingInit {
         margin: 0 0;
         padding: 0 0;
       }
-
       .mingCanvas {
         width: 100%;
         height: 100%;
         z-index: -1;
       }
-      
       html, body {
         overflow: hidden;
       }
-
       .mingM{
         z-index: 1;
         position:fixed;
@@ -48,22 +33,18 @@
 
         background-color: rgba(242, 234, 211,0.8);
       }
-
       .mingTitle{
         z-index: 1;
         text-align: center;
       }
-
       body {
-          background-image: url('background.png');
+          background-image: url('background.jpg');
           background-repeat: no-repeat;
           background-attachment: fixed;
           background-size: cover;
         }
     </style>
 </head>
-
-<!---------------------->
 
 <body class="mingInit">
   <div class="mingM mingInit">
@@ -74,11 +55,7 @@
     <h1 class="mingInit mingTitle"><a href="https://blog.kawayi.moe">Blog(Legacy)</a></h1>
   </div>
   <canvas id="MingCanvas" class="mingInit mingCanvas"></canvas>
-  
-<script>
-</script>
 
 </body>
-<!---------------------->
 
 </html>
