@@ -3,39 +3,38 @@
 
 <head>
     <meta charset="utf-8">
-    <meta name="viewport" content="width=1024,height=762">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="preload" href="background.jpg" as="image" />
     <link rel="preload" href="earth.jpg" as="image" />
-    <meta name="author" content="kawayi.moe">
+    <meta name="author" content="戈多">
     <link rel="icon" type="image/x-icon" href="earth.jpg">
     <title>🌏戈多的网络导航🌏</title>
     <style>
-      .mingInit {
+      .init {
         margin: 0 0;
         padding: 0 0;
       }
-      .mingCanvas {
-        width: 100%;
-        height: 100%;
-        z-index: -1;
-      }
       html, body {
         overflow: hidden;
+        padding: 0;
+        margin: 0.0001px;
       }
-      .mingM{
-        z-index: 1;
-        position:fixed;
-        margin-top: 30%;
-        margin-left: 70%;
-
-        min-width: 25%;
-        min-height: 30%;
+      .m{
+        padding-top: 5vh;
+        margin-left: 60vw;
+        width: 40vw;
+        height: 100vh;
 
         background-color: rgba(242, 234, 211,0.8);
       }
-      .mingTitle{
-        z-index: 1;
+      h1{
+        font-size: 2.4vh;
+      }
+      .title{
         text-align: center;
+      }
+      .options{
+        margin-top: 10vh;
       }
       body {
           background-image: url('background.jpg');
@@ -46,16 +45,14 @@
     </style>
 </head>
 
-<body class="mingInit">
-  <div class="mingM mingInit">
-    <h1 class="mingInit mingTitle">欢迎来到戈多的网络导航🌏</h1>
-    <h1 class="mingInit mingTitle">:-)</h1>
-    <h1 class="mingInit mingTitle"><a href="https://angel.kawayi.moe">Blog</a></h1>
-    <h1 class="mingInit mingTitle"><a href="https://most.kawayi.moe">最萌人物评选</a></h1>
-    <h1 class="mingInit mingTitle"><a href="https://blog.kawayi.moe">Blog(Legacy)</a></h1>
+<body>
+  <div class="m init">
+    <h1 class="init title">欢迎来到戈多的网络导航🌏</h1>
+    <h1 class="init title">:-)</h1>
+    <h1 class="init title options"><a href="https://angel.kawayi.moe">Blog</a></h1>
+    <h1 class="init title options"><a href="https://most.kawayi.moe">最萌人物评选</a></h1>
+    <h1 class="init title options"><a href="https://blog.kawayi.moe">Blog(Legacy)</a></h1>
   </div>
-  <canvas id="MingCanvas" class="mingInit mingCanvas"></canvas>
-
 </body>
 
 </html>
